@@ -33,7 +33,7 @@ Isso fará o download do modelo padrão.
 `
 hugging-quants/Llama-3.2-3B-Instruct-Q4_K_M-GGUF
 `
-* Para usar outro repositório/modelo, informe o argumento --repo:
+* Para usar outro modelo do llama, informe o argumento --repo:
 ```
 python manage.py download_model --repo <owner>/<repo-name>
 ```
