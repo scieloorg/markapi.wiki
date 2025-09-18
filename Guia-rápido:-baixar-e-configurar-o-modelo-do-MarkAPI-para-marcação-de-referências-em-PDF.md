@@ -12,15 +12,8 @@ Pré‑requisitos
 1. Copie o valor do token.
 
 ### Passo 2 — Configurar a variável de ambiente HF_TOKEN
-Defina a variável HF_TOKEN com o token criado. Exemplos:
-```
-Docker Compose (exemplo no serviço web):
-services:
-  web:
-    environment:
-      - HF_TOKEN=${HF_TOKEN}
-```
-No projeto markapi, há um modelo que você deve realizar o download para fazer uso da marcação de refêrencias no PDF.
+No Arquivo `./.envs/.local/.django`, defina a variável HF_TOKEN com o token criado.
+
 
 ### Passo 3 — Baixar o modelo dentro do container do Django
 
