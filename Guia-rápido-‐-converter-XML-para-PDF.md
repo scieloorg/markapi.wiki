@@ -4,7 +4,7 @@ Pré‑requisitos
 * Ter login no sistema Markapi
 * Ter arquivo XML de artigo
 
-### Passo 1 — Subir arquivo XML
+### Passo 1 — Enviar XML
 Entre na ... <EM CONSTRUÇÃO>...
 
 ### Passo 2 — Baixar PDF
