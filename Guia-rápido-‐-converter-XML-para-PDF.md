@@ -10,5 +10,5 @@ Entre na ... <EM CONSTRUÇÃO>...
 ### Passo 2 — Baixar PDF
 Baixe o arquivo PDF a partir da tela que lista os arquivos XML convertidos. Para isso, clique <EM CONSTRUÇÃO>...
 
-### Passo extra - Baixar DOCX
+### Passo extra — Baixar DOCX
 É possível baixar o arquivo intermediário DOCX para realizar ajustes manuais. Esse arquivo pode ser convertido a PDF a partir do próprio editor de texto adotado pelo usuário.
