@@ -5,12 +5,14 @@ Siga os passos seguintes para enviar um arquivo XML e baixar o arquivo PDF corre
 * Ter login no sistema SciELO MarkAPI
 * Ter arquivo pelo menos um artigo SciELO em formato
 
+
 ### Passo 1 — Acessar sistema MarkAPI
 1. No navegador, acesse o site do MarkAPI
 2. Entre com as credenciais e faça o login confirmando os dados inseridos
 Após esta etapa, a tela final deverá ser a seguinte:
 
 <img alt="Página principal" src="https://github.com/user-attachments/assets/0d951d54-bbd8-4e25-a7a8-00810667d413" />
+
 
 ### Passo 2 — Acessar seção para envio de arquivo XML
 1. No menu à esquerda, clique em XML Manager
@@ -47,7 +49,7 @@ O arquivo obtido será similar ao que mostra a seguinte tela
 <img alt="Visualização de arquivo PDF" src="https://github.com/user-attachments/assets/63306eee-2d3f-42fd-90d6-4d687ceb00c7" /> 
 
 
-### Passo 4 — Baixar DOCX
+### Passo 5 — Baixar DOCX
 1. É possível baixar o arquivo intermediário DOCX, gerado durante o processo, para realizar ajustes manuais. Esse arquivo pode ser convertido em PDF a partir do próprio editor de texto adotado pelo usuário. Para baixar o arquivo intermediário DOCX, clique no nome do arquivo, à direta, como também ilustra a imagem anterior. O arquivo obtido será similar ao que mostra a seguinte tela (LibreOffice)
 
 <img alt="Visualização de arquivo DOCX" src="https://github.com/user-attachments/assets/7a6405ee-813e-4ec5-b7cf-7729852874ec" />
