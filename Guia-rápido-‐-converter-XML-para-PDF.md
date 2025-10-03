@@ -36,7 +36,7 @@ Após esta etapa, a tela final deverá ser a seguinte:
 
 
 ### Passo 4 — Baixar PDF
-1. O sistema levará alguns segundos para processar o arquivo XML. Para ver o resultado, acesse o menu "XML Manager" e depois "XML Document PDF", como mostram as seguintes na imagem seguinte
+1. O sistema levará alguns segundos para processar o arquivo XML. Para ver o resultado, acesse o menu "XML Manager" e depois "XML Document PDF", como mostram as setas na imagem seguinte
 
 <img alt="Destaque para setas indicando menu XML Document PDF" src="https://github.com/user-attachments/assets/83af1752-c48d-4fe6-b555-9dfc0593525b" />
 
