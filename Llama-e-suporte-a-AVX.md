@@ -1,4 +1,6 @@
-# Biblioteca `llama-cpp-python` e suporte AVX
+# Llama e suporte a AVX
+
+Esse guia destaca a importância de utilizar CPUs com suporte a **Advanced Vector Extensions (AVX)** — identificadas pelas *flags* `avx*` — para obter o máximo desempenho ao executar modelos com a biblioteca `llama-cpp-python`.
 
 ## Visão Geral
 
@@ -10,7 +12,7 @@ O núcleo da performance vem da execução vetorizada via instruções **AVX**, 
 
 ## Aceleração com AVX
 
-As **Advanced Vector Extensions (AVX)** são instruções SIMD introduzidas pela Intel e AMD para processar múltiplos dados por ciclo de CPU.
+AVX são instruções SIMD introduzidas pela Intel e AMD para processar múltiplos dados por ciclo de CPU.
 O LLaMA.cpp detecta automaticamente suporte a **AVX**, **AVX2** ou **AVX-512** durante a compilação, ajustando as rotinas da biblioteca GGML para explorar o máximo desempenho possível.
 
 | Extensão suportada | Desempenho estimado            |
