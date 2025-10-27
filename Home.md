@@ -19,6 +19,7 @@ O **MarkAPI** é um sistema de conversão bidirecional de documentos científico
 ### Conversão
 - [**Converter XML para PDF**](https://github.com/scieloorg/markapi/wiki/Converter-XML-para-PDF)
 - [**Converter DOCX para XML**](https://github.com/scieloorg/markapi/wiki/Converter-DOCX-para-XML) 
+- [**Marcação de referências**](https://github.com/scieloorg/markapi/wiki/Marca%C3%A7%C3%A3o-de-refer%C3%AAncias)
 
 ### Validação e Relatórios  
 - [**Interpretar Relatórios de Validação**](https://github.com/scieloorg/markapi/wiki/Valida%C3%A7%C3%A3o-de-Conte%C3%BAdo-e-Registro-de-Exce%C3%A7%C3%B5es) - Como usar os arquivos de exceções e validação para corrigir problemas
