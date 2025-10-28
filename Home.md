@@ -1,26 +1,56 @@
-# MarkAPI
+# SciELO XML Tools
 
-O **MarkAPI** é um sistema de conversão bidirecional de documentos científicos. O sistema transforma arquivos XML no formato SciELO em documentos PDF e DOCX utilizando o módulo de geração da biblioteca packtools, com suporte completo a metadados de autores, informações do periódico e conteúdo do artigo, incluindo tabelas e figuras. Na direção inversa, o sistema converte documentos DOCX em XML estruturado, extraindo referências bibliográficas, identificando metadados e organizando o conteúdo conforme padrões científicos. O processamento utiliza os modelos LLaMA e Google Gemini, executando as conversões de forma automática.
+O **SciELO XML Tools** é um sistema de gestão e processamento de documentos científicos, desenvolvido para a plataforma SciELO, que automatiza o processamento e validação de artigos acadêmicos em formato XML seguindo o padrão JATS/SciELO PS.
 
-## Funcionalidades Principais
+**Público-alvo**: Editores científicos, equipes editoriais e profissionais de publicação acadêmica.
 
-- **Conversão XML → PDF/DOCX**: Transformação automática de artigos científicos em formatos de publicação
-- **Validação Técnica**: Verificação da conformidade do XML com padrões estabelecidos
-- **Relatórios Detalhados**: Geração de arquivos de diagnóstico para identificação e correção de problemas no XML
-- **Arquivo Intermediário**: Produção de arquivo DOCX editável para ajustes manuais
-- **Conversão DOCX → XML**: Marcação automática de documentos DOCX
-- **Referências → XML**: Marcação automática de referências textuais
+## Processamentos Automatizados
+
+O sistema realiza três tipos de processamento:
+
+1. **DOCX → XML**: Transforma manuscritos Word em XML estruturado
+2. **Referências → XML**: Extrai e marca referências bibliográficas em XML
+3. **XML → PDF**: Gera versão final para publicação
+
+## Funcionalidades Complementares
+
+- **Validação Técnica**: Verifica conformidade do XML com padrões JATS/SciELO PS
+- **Relatórios de Diagnóstico**: Identifica e documenta problemas no XML para correção
+- **Arquivo Intermediário**: Gera DOCX editável para ajustes manuais antes do processamento final
 
 ## Guias e Tutoriais
 
-### Configuração
-- [**Instalação e Configuração**](link-instalacao) - Como instalar e configurar o ambiente MarkAPI
+- [**Instalação e Configuração**](https://github.com/scieloorg/markapi/wiki/Instalacao) - Preparação do ambiente de trabalho
+- [**Processamento DOCX → XML**](https://github.com/scieloorg/markapi/wiki/Converter-DOCX-para-XML) - Transformação de documentos Word em XML estruturado
+- [**Marcação de Referências**](https://github.com/scieloorg/markapi/wiki/Marca%C3%A7%C3%A3o-de-refer%C3%AAncias) - Processamento automático de referências bibliográficas
+- [**Geração XML → PDF**](https://github.com/scieloorg/markapi/wiki/Converter-XML-para-PDF) - Criação da versão final para publicação
+- [**Relatórios de Validação**](https://github.com/scieloorg/markapi/wiki/Valida%C3%A7%C3%A3o-de-Conte%C3%BAdo-e-Registro-de-Exce%C3%A7%C3%B5es) - Interpretação e correção de problemas no XML
 
-### Conversão
-- [**Converter XML para PDF**](https://github.com/scieloorg/markapi/wiki/Converter-XML-para-PDF)
-- [**Converter DOCX para XML**](https://github.com/scieloorg/markapi/wiki/Converter-DOCX-para-XML) 
-- [**Marcação de referências**](https://github.com/scieloorg/markapi/wiki/Marca%C3%A7%C3%A3o-de-refer%C3%AAncias)
+## Fluxograma do Processo
+```mermaid
+graph LR
+    A[DOC]
+    C[REF]
+    B[PRC]
+    D[XML]
+    E{VLD}
+    F[CRR]
+    G[PDF]
+    
+    A --> B
+    C --> B
+    B --> D
+    D --> E
+    E -->|S| G
+    E -->|N| F
+    F --> D
+```
 
-### Validação e Relatórios  
-- [**Interpretar Relatórios de Validação**](https://github.com/scieloorg/markapi/wiki/Valida%C3%A7%C3%A3o-de-Conte%C3%BAdo-e-Registro-de-Exce%C3%A7%C3%B5es) - Como usar os arquivos de exceções e validação para corrigir problemas
-
+**Legenda:**
+- **DOC**: DOCX (documento Word original)
+- **REF**: Referências bibliográficas
+- **PRC**: Processamento automatizado
+- **XML**: XML estruturado (formato intermediário)
+- **VLD**: Validação de conformidade
+- **CRR**: Correção e ajustes
+- **PDF**: PDF final publicável
