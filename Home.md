@@ -8,9 +8,9 @@ O **SciELO XML Tools** é um sistema de gestão e processamento de documentos ci
 
 O sistema realiza três tipos de processamento:
 
-1. **DOCX → XML**: Transforma manuscritos Word em XML estruturado
-2. **Referências → XML**: Extrai e marca referências bibliográficas em XML
-3. **XML → PDF**: Gera versão final para publicação
+1. **DOCX → XML**: Converte manuscritos Word em versão preliminar de XML estruturado
+2. **Referências → XML**: Extrai e marca referências bibliográficas em versão preliminar de XML estruturado
+3. **XML → PDF**: Converte XML em versão preliminar de PDF
 
 ## Funcionalidades Complementares
 
@@ -47,10 +47,10 @@ graph LR
 ```
 
 **Legenda:**
-- **DOC**: DOCX (documento Word original)
-- **REF**: Referências bibliográficas
-- **PRC**: Processamento automatizado
-- **XML**: XML estruturado (formato intermediário)
-- **VLD**: Validação de conformidade
-- **CRR**: Correção e ajustes
-- **PDF**: PDF final publicável
+- **DOC**: Manuscrito original no formato DOCX
+- **REF**: Referências bibliográficas extraídas do manuscrito (texto)
+- **PRC**: Conversão automatizada de DOCX e referências em XML estruturado preliminar
+- **XML**: Documento XML estruturado preliminar seguindo padrões JATS/SciELO PS
+- **VLD**: Validação técnica de conformidade com padrões JATS/SciELO PS
+- **CRR**: Processo de correção e refinamento manual do XML com base nos diagnósticos de validação
+- **PDF**: Documento PDF preliminar gerado a partir do XML para revisão e aprovação
