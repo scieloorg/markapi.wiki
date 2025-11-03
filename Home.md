@@ -20,7 +20,7 @@ O sistema realiza três tipos de processamento:
 
 ## Guias e Tutoriais
 
-- [**Instalação e Configuração**](https://github.com/scieloorg/markapi/wiki/Instalacao) - Preparação do ambiente de trabalho
+- [**Instalação e Configuração**](https://github.com/scieloorg/markapi/wiki/Guia-de-Instala%C3%A7%C3%A3o-do-MarkAPI) - Preparação do ambiente de trabalho
 - [**Processamento DOCX → XML**](https://github.com/scieloorg/markapi/wiki/Converter-DOCX-para-XML) - Transformação de documentos Word em XML estruturado
 - [**Marcação de Referências**](https://github.com/scieloorg/markapi/wiki/Marca%C3%A7%C3%A3o-de-refer%C3%AAncias) - Processamento automático de referências bibliográficas
 - [**Geração XML → PDF**](https://github.com/scieloorg/markapi/wiki/Converter-XML-para-PDF) - Criação da versão final para publicação
