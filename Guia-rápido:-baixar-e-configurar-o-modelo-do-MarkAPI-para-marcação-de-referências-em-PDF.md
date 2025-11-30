@@ -44,6 +44,9 @@ python manage.py download_model --repo hugging-quants/Llama-3.2-1B-Instruct-Q4_K
 
 Consulte os modelos disponíveis e atualizações em [huggingface/hugging-quants](https://huggingface.co/hugging-quants).
 
+### Exemplo de como deve ficar a configuração na aplicação do modelo do llama:
+
+<img width="1288" height="829" alt="Screenshot 2025-11-30 at 10 18 17" src="https://github.com/user-attachments/assets/968b8211-4872-445d-9fd4-e292b15765c8" />
 
 
  
