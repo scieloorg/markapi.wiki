@@ -24,7 +24,7 @@ fixtures/research-article/research_article_template.docx
 
 ---
 
-## Conteúdo garantido no template
+## Conteúdo marcado no template
 
 O ficheiro inclui, nesta ordem, os blocos abaixo. Cada um corresponde a etiquetas ou tipos tratados por `markuplib/function_docx.py` e `markup_doc/tasks.py`:
 
