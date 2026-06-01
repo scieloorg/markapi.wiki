@@ -1,5 +1,5 @@
 
-## O que é
+## O que é SciELO Template DOCX
 
 O **research_article_template.docx** é o template oficial de artigo de pesquisa para a **versão atual** do MarkAPI (SciELO Tools). Foi construído a partir das regras de extração e rotulagem implementadas no código desta versão e serve como manuscrito de referência para autores, editores e equipes de desenvolvimento.
 
