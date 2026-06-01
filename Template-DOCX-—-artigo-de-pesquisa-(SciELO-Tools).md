@@ -46,7 +46,7 @@ O parágrafo **INTRODUÇÃO** (16 pt, negrito) delimita o *first_block* enviado 
 
 ---
 
-## Como usar
+## Passo a passo utilizando o SciELO Tools
 
 1. Descarregue o [template DOCX](https://github.com/scieloorg/markapi/raw/main/fixtures/research-article/research_article_template.docx).
 2. No Wagtail: **Marcação editorial → Carregar DOCX** — envie o ficheiro (o campo *Document Title* pode ficar vazio).
